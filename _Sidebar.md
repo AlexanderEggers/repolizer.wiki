@@ -63,7 +63,3 @@
 [[@Progress Annotation]]
 
 [[@Header Annotation]]
-
-# Misc
-
-[[Repositories without processor]]
