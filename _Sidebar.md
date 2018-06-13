@@ -2,7 +2,7 @@
 
 [[Home]]
 
-[[Quick Guide]]
+[[Quick Start]]
 
 [[Examples]]
 
