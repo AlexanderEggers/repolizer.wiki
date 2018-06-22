@@ -18,10 +18,6 @@
 
 [[Response Service]]
 
-[[Response Service]]
-
-[[Network Controller]]
-
 # Adapter
 
 [[Adapter Overview]]
