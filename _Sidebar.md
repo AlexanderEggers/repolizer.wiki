@@ -22,6 +22,28 @@
 
 [[Network Controller]]
 
+# Adapter
+
+[[Adapter Overview]]
+
+[[Future Adapter]]
+
+[[Simple Adapter]]
+
+[[Network Adapter]]
+
+[[Storage Adapter]]
+
+[[Cache Adapter]]
+
+[[Image Adapter]]
+
+[[Wrapper Adapter]]
+
+[[Room Adapter]]
+
+[[LiveData Adapter]]
+
 # Repository
 
 [[Repository Overview]]
@@ -35,6 +57,8 @@
 [[@DB Annotation]]
 
 [[@CACHE Annotation]]
+
+[[@IMAGE Annotation]]
 
 # Database
 
