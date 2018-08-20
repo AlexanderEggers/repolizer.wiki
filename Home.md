@@ -1,3 +1,5 @@
+## NOTE: Documentation is not up-to-date and the latest version 0.4.0 had some major changes! Updates coming soon.
+
 Welcome to the repolizer wiki! This wiki is under construction and won't have information to most of the features of this library.
 
 This introduction provides you with some basic knowledge to get started:
