@@ -1,4 +1,4 @@
-## NOTE: Documentation is not up-to-date and the latest version 0.4.0 had some major changes! Updates coming soon.
+## NOTE: Documentation is not up-to-date and the latest version 0.4.0 had some major changes! Updates coming soon. For now, use the example project to get an idea how to use the latest version.
 
 Welcome to the repolizer wiki! This wiki is under construction and won't have information to most of the features of this library.
 
